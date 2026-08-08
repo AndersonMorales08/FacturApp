@@ -28,12 +28,12 @@ export default function Page() {
             </div>
             <form onSubmit={handleSubmit}>
                 <div className="flex flex-row gap-3 items-center justify-center mb-5">
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-1" min="0" max="9" maxLength={1} />
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-2" min="0" max="9" maxLength={1} />
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-3" min="0" max="9" maxLength={1} />
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-4" min="0" max="9" maxLength={1} />
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-5" min="0" max="9" maxLength={1} />
-                        <input className={`${styles.input} ${styles.input_number_code}`} type="number"  name="num-6" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-1" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-2" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-3" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-4" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-5" min="0" max="9" maxLength={1} />
+                        <input className={`${styles.input} ${styles.input_field} ${styles.input_number_code}`} type="number"  name="num-6" min="0" max="9" maxLength={1} />
                 </div>
                 <p className={`text-sm ${styles.primary_color_text} text-center`}>¿No llega el código? <span className={`${styles.icon_color} underline`}>Reenviar en 0:45</span> </p>
                 <div className="grid grid-cols-[1fr_1fr_1fr] gap-2 mt-10">

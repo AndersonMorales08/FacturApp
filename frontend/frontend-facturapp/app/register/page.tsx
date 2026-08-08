@@ -23,34 +23,34 @@ export default function Page() {
             <div className="flex flex-col gap-8">
                 <div className="flex flex-col gap-1">
                     <label className={styles.label} htmlFor="name">Nombre de la empresa</label>
-                    <input className={styles.input} type="text" name="name-company" placeholder="Nombre de la empresa" />
+                    <input className={`${styles.input} ${styles.input_field}`} type="text" name="name-company" placeholder="Nombre de la empresa" />
                 </div>
                 <div className="grid grid-cols-[2fr_1fr_2fr] gap-2">
                     <div className="flex flex-col gap-1">
                         <label className={styles.label}  htmlFor="Nit">NIT</label>
-                        <input className={styles.input} type="text" name="Nit" placeholder="NIT" />
+                        <input className={`${styles.input} ${styles.input_field}`} type="text" name="Nit" placeholder="NIT" />
                     </div>
                     <div></div>
                     <div className="flex flex-col gap-1">
                         <label className={styles.label} htmlFor="phone">Teléfono</label>
-                        <input className={styles.input} type="tel" name="phone" placeholder="Teléfono" />
+                        <input className={`${styles.input} ${styles.input_field}`} type="tel" name="phone" placeholder="Teléfono" />
                     </div>
                 </div>
                 
                 <div className="flex flex-col gap-1">
                     <label className={styles.label} htmlFor="email">Correo electrónico</label>
-                    <input className={styles.input} type="email" name="email" placeholder="Correo electrónico" />
+                    <input className={`${styles.input} ${styles.input_field}`} type="email" name="email" placeholder="Correo electrónico" />
                 </div>
 
                 <div className="grid grid-cols-[2fr_1fr_2fr] gap-2">
                     <div className="flex flex-col gap-1">
                         <label className={styles.label} htmlFor="password">Contraseña</label>
-                        <input className={styles.input} type="password" name="password" placeholder="Contraseña" />
+                        <input className={`${styles.input} ${styles.input_field}`} type="password" name="password" placeholder="Contraseña" />
                     </div>
                     <div></div>
                     <div className="flex flex-col gap-1">
                         <label className={styles.label} htmlFor="confirm-password">Confirmar contraseña</label>
-                        <input className={styles.input} type="password" name="confirm-password" placeholder="Confirmar contraseña" />
+                        <input className={`${styles.input} ${styles.input_field}`} type="password" name="confirm-password" placeholder="Confirmar contraseña" />
                     </div>
                 </div>              
             </div>

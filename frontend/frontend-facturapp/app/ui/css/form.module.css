@@ -11,12 +11,35 @@
 .input {
     background-color: transparent;
     color: var(--primary-color-text);
-    border-radius: 0.375rem;
     border: 1px solid var(--primary-color-text);
+}
+
+.input_field {
+    border-radius: 0.375rem;
+}
+
+.input_checkbox {
+    border-radius: 0.2rem;
+}
+
+.input_checkbox:checked {
+    background-color: var(--color-principal);
+    border-color: var(--color-principal);
 }
 
 .button_color {
     background-color: var(--color-principal);
+}
+
+.button_login_google {
+    background-color: black;
+    border: 1px solid var(--primary-color-text);
+    border-radius: 0.375rem;
+}
+
+.button_login_google:hover {
+    background-color: var(--primary-color-text);
+    color: black;
 }
 
 .icon_color {
