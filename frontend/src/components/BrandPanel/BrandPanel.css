@@ -1,0 +1,146 @@
+.brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  background: var(--color-brand-dark);
+  color: white;
+  border-radius: var(--radius-lg);
+  padding: 44px;
+}
+
+/* Logo */
+.brand__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand__logo-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--color-brand-lime);
+  color: var(--color-brand-dark);
+}
+
+.brand__logo-text {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.brand__logo-dot {
+  color: var(--color-brand-primary);
+}
+
+/* Textos */
+.brand__tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-brand-lime);
+}
+
+.brand__tag::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-brand-lime);
+}
+
+.brand__title {
+  margin: 0 0 20px;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.brand__subtitle {
+  margin: 0 0 40px;
+  max-width: 420px;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.7);
+}
+
+/* Testimonio */
+.brand__testimonial {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  height: 370px;
+  margin: 0;
+  padding: 24px;
+  border-radius: 16px;
+  /* Placeholder: luego lo cambiamos por la foto */
+  background: linear-gradient(to top, rgb(0 0 0 / 0.6), transparent),
+    linear-gradient(135deg, #7c8a6b, #3f4d3c);
+}
+
+.brand__quote {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.brand__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: rgb(255 255 255 / 0.7);
+}
+
+.brand__author strong {
+  color: white;
+}
+
+.brand__avatar {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.2);
+  font-size: 11px;
+}
+
+/* Pie */
+.brand__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.brand__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: rgb(255 255 255 / 0.7);
+}
+
+.brand__stat strong {
+  font-size: 22px;
+  font-weight: 400;
+  color: white;
+}
+
+.brand__secure {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: rgb(255 255 255 / 0.7);
+}
+
+.brand__secure svg {
+  color: var(--color-brand-lime);
+}

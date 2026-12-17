@@ -1,0 +1,25 @@
+:root {
+  --color-brand-dark: #123d33;
+  --color-brand-primary: #1a7f5a;
+  --color-brand-lime: #d9f99d;
+  --color-text: #1c2b26;
+  --color-text-muted: #6b7a74;
+  --color-border: #e3e8e5;
+  --color-background: #ffffff;
+
+  --radius-lg: 24px;
+
+  font-family: 'Inter Variable', system-ui, sans-serif;
+  color: var(--color-text); 
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+}
